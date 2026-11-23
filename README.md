@@ -10,7 +10,7 @@ Building open, self-hosted cloud infrastructure in Canada.
 
 ### Personal Site - Blog & Portfolio
 
-[mathewstorm.ca](https://mathewstorm.ca) -- [Github Source](https://github.com/smattymatty/my-rust-spellbook-site)
+[mathewstorm.ca](https://mathewstorm.ca)
 
 My own custom static site generator, written in rust, hosted on Storm Buckets.
 
@@ -19,7 +19,7 @@ My own custom static site generator, written in rust, hosted on Storm Buckets.
 - [Django Spellbook](https://pypi.org/project/django-spellbook/)  - Markdown CMS with spellblock syntax
 - [Django Mercury Performance](https://pypi.org/project/django-mercury-performance/)  - Simple, powerful performance monitoring for Django tests
 
-- [Storm Pulse Agent](https://pypi.org/project/storm-pulse-agent/) - Secure server management agent for Storm Developments. Connects outbound to a Django dashboard over WebSocket with mTLS, pushes system metrics, and executes whitelisted deploy commands. Zero listening ports.
+- [Storm Pulse Agent](https://pypi.org/project/storm-pulse-agent/) - Secure server management agent for Storm Developments. Connects outbound to a Django dashboard over WebSocket with mTLS, pushes system metrics, and executes whitelisted deploy commands. Zero listening ports, never on root.
 
 
 ## Founder of [Storm Developments](https://stormdevelopments.ca)
