@@ -31,6 +31,4 @@ Canadian cloud infrastructure, built on open source and operated by us.
 **[Storm Pulse](https://git.stormdevelopments.ca/official-public/storm-pulse)** - the open source, security-first agent that runs the servers Buckets sits on. Outbound-only, mTLS, HMAC-signed commands, zero listening ports.
 
 ## Why the mirror?
-GitHub is where people find me; my own forge is where the work lives. Same commits, both places — canonical on infrastructure I run.
-- [git.stormdevelopments.ca](https://git.stormdevelopments.ca) — Storm's Forgejo forge
-- [git.deuxfleurs.fr/smattymatty](https://git.deuxfleurs.fr/smattymatty?tab=activity) — where my Garage contributions land
+GitHub is where people find me; my own forge is where the work lives.
